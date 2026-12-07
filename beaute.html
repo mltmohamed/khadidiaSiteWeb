@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauté & Parfums | Lady First Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="top-bar"><p>Livraison offerte à Bamako dès 50 000 FCFA d'achat ✨</p></div>
+
+    <header class="header">
+        <div class="header-container">
+            <button class="mobile-menu-btn" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+            <nav class="nav-menu">
+                <a href="index.html">Accueil</a>
+                <a href="boutique.html">Boutique</a>
+                <a href="nouveautes.html">Nouveautés</a>
+                <a href="beaute.html" class="active">Beauté</a>
+                <a href="a-propos.html">À propos</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="logo"><a href="index.html">LADY FIRST<span>SHOP</span></a></div>
+            <div class="header-icons">
+                <a href="recherche.html" aria-label="Recherche"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <button aria-label="Compte"><i class="fa-regular fa-user"></i></button>
+                <a href="favoris.html" aria-label="Favoris"><i class="fa-regular fa-heart"></i></a>
+                <a href="panier.html" class="cart-btn" aria-label="Panier"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cart-count">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <h1>Beauté & Parfums</h1>
+        <p>Révélez votre éclat avec notre univers de soins et de fragrances d'exception.</p>
+    </section>
+
+    <main class="shop-page container" style="margin-top: 70px;">
+        <div class="section-header">
+            <h2>Nos incontournables beauté</h2>
+            <p>Des formules raffinées, pensées pour sublimer votre routine.</p>
+        </div>
+
+        <div class="shop-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="product-badge">Best-seller</span>
+                    <img src="https://images.unsplash.com/photo-1508771400123-e194ad75c0e3?q=80&w=800&auto=format&fit=crop" alt="Eau de Parfum Rosé">
+                    <button class="wishlist-toggle" aria-label="Favoris"><i class="fa-regular fa-heart"></i></button>
+                    <button class="quick-add" data-name="Eau de Parfum Rosé" data-price="58000">Ajout rapide +</button>
+                </div>
+                <div class="product-info">
+                    <h3><a href="produit.html">Eau de Parfum Rosé</a></h3>
+                    <p class="price">58 000 FCFA</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1748543668676-ea8241cb3886?q=80&w=800&auto=format&fit=crop" alt="Coffret Soin Éclat">
+                    <button class="wishlist-toggle" aria-label="Favoris"><i class="fa-regular fa-heart"></i></button>
+                    <button class="quick-add" data-name="Coffret Soin Éclat" data-price="45000">Ajout rapide +</button>
+                </div>
+                <div class="product-info">
+                    <h3><a href="produit.html">Coffret Soin Éclat</a></h3>
+                    <p class="price">45 000 FCFA</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="product-badge">Nouveau</span>
+                    <img src="https://images.unsplash.com/photo-1598341276221-975f3f1c5e4f?q=80&w=800&auto=format&fit=crop" alt="Brume Parfumée Fleur de Coton">
+                    <button class="wishlist-toggle" aria-label="Favoris"><i class="fa-regular fa-heart"></i></button>
+                    <button class="quick-add" data-name="Brume Parfumée Fleur de Coton" data-price="32000">Ajout rapide +</button>
+                </div>
+                <div class="product-info">
+                    <h3><a href="produit.html">Brume Parfumée Fleur de Coton</a></h3>
+                    <p class="price">32 000 FCFA</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?q=80&w=800&auto=format&fit=crop" alt="Huile Corps Nourrissante">
+                    <button class="wishlist-toggle" aria-label="Favoris"><i class="fa-regular fa-heart"></i></button>
+                    <button class="quick-add" data-name="Huile Corps Nourrissante" data-price="28000">Ajout rapide +</button>
+                </div>
+                <div class="product-info">
+                    <h3><a href="produit.html">Huile Corps Nourrissante</a></h3>
+                    <p class="price">28 000 FCFA</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1626895872564-b691b6877b83?q=80&w=800&auto=format&fit=crop" alt="Rouge à Lèvres Mat">
+                    <button class="wishlist-toggle" aria-label="Favoris"><i class="fa-regular fa-heart"></i></button>
+                    <button class="quick-add" data-name="Rouge à Lèvres Mat" data-price="15000">Ajout rapide +</button>
+                </div>
+                <div class="product-info">
+                    <h3><a href="produit.html">Rouge à Lèvres Mat</a></h3>
+                    <p class="price">15 000 FCFA</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1583241801142-113b9f5bbde5?q=80&w=800&auto=format&fit=crop" alt="Palette Regard Intense">
+                    <button class="wishlist-toggle" aria-label="Favoris"><i class="fa-regular fa-heart"></i></button>
+                    <button class="quick-add" data-name="Palette Regard Intense" data-price="38000">Ajout rapide +</button>
+                </div>
+                <div class="product-info">
+                    <h3><a href="produit.html">Palette Regard Intense</a></h3>
+                    <p class="price">38 000 FCFA</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="cta-band">
+        <h2>Offrez-vous un moment de douceur</h2>
+        <p>Découvrez l'ensemble de notre univers beauté.</p>
+        <a href="boutique.html" class="btn-primary" style="background: var(--noir-profond); border-color: var(--noir-profond);">Explorer la boutique</a>
+    </div>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>LADY FIRST SHOP</h4>
+                <p>La mode féminine dans toute sa splendeur. Élégance, qualité et modernité, livrées à Bamako et partout au Mali.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://wa.me/22375846178" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Boutique</h4>
+                <a href="nouveautes.html">Nouveautés</a>
+                <a href="boutique.html">Robes & Ensembles</a>
+                <a href="boutique.html">Sacs & Accessoires</a>
+                <a href="beaute.html">Beauté & Parfums</a>
+            </div>
+            <div class="footer-col">
+                <h4>Aide</h4>
+                <a href="faq.html">Livraison & Retours</a>
+                <a href="guide-tailles.html">Guide des tailles</a>
+                <a href="contact.html">Nous contacter</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+            <div class="footer-col">
+                <h4>La Maison</h4>
+                <a href="a-propos.html">À propos</a>
+                <a href="favoris.html">Mes favoris</a>
+                <a href="recherche.html">Recherche</a>
+                <a href="panier.html">Mon panier</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lady First Shop. Tous droits réservés. Bamako, Mali.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

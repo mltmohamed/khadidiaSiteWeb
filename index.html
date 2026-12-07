@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lady First Shop | Mode & Élégance Féminine au Mali</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <p>Livraison offerte à Bamako dès 50 000 FCFA d'achat ✨</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="nav-menu">
+                <a href="index.html" class="active">Accueil</a>
+                <a href="boutique.html">Boutique</a>
+                <a href="nouveautes.html">Nouveautés</a>
+                <a href="beaute.html">Beauté</a>
+                <a href="a-propos.html">À propos</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="logo">
+                <a href="index.html">LADY FIRST<span>SHOP</span></a>
+            </div>
+            <div class="header-icons">
+                <a href="recherche.html" aria-label="Recherche"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <button aria-label="Compte"><i class="fa-regular fa-user"></i></button>
+                <a href="favoris.html" aria-label="Favoris"><i class="fa-regular fa-heart"></i></a>
+                <a href="panier.html" class="cart-btn" aria-label="Panier">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-subtitle">Nouvelle Collection</span>
+            <h1>L'élégance<br>commence par vous.</h1>
+            <p>Découvrez des pièces intemporelles, conçues pour sublimer votre féminité et affirmer votre confiance.</p>
+            <a href="boutique.html" class="btn-primary">Découvrir la collection</a>
+        </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories-section">
+        <div class="container">
+            <div class="categories-grid">
+                <a href="boutique.html?categorie=robes" class="category-card">
+                    <i class="fa-solid fa-shirt"></i>
+                    <span>Vêtements</span>
+                </a>
+                <a href="boutique.html?categorie=chaussures" class="category-card">
+                    <i class="fa-solid fa-shoe-prints"></i>
+                    <span>Chaussures</span>
+                </a>
+                <a href="boutique.html?categorie=sacs" class="category-card">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span>Sacs</span>
+                </a>
+                <a href="boutique.html?categorie=accessoires" class="category-card">
+                    <i class="fa-solid fa-glasses"></i>
+                    <span>Accessoires</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUITS -->
+    <section class="shop-section" id="boutique">
+        <div class="container">
+            <div class="section-header">
+                <h2>Les Incontournables</h2>
+                <p>Sélectionnés avec soin pour vous.</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-badge">Nouveau</span>
+                        <img src="https://images.unsplash.com/photo-1568251188392-ae32f898cb3b?q=80&w=800&auto=format&fit=crop" alt="Robe de soirée noire">
+                        <button class="wishlist-toggle" aria-label="Ajouter aux favoris"><i class="fa-regular fa-heart"></i></button>
+                        <button class="quick-add" data-name="Robe Élégante Noire" data-price="85000">Ajout rapide +</button>
+                    </div>
+                    <div class="product-info">
+                        <h3><a href="produit.html">Robe Élégante Noire</a></h3>
+                        <p class="price">85 000 FCFA</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1691480250099-a63081ecfcb8?q=80&w=800&auto=format&fit=crop" alt="Sac à main de luxe">
+                        <button class="wishlist-toggle" aria-label="Ajouter aux favoris"><i class="fa-regular fa-heart"></i></button>
+                        <button class="quick-add" data-name="Sac à Main Iconique" data-price="165000">Ajout rapide +</button>
+                    </div>
+                    <div class="product-info">
+                        <h3><a href="produit.html">Sac à Main Iconique</a></h3>
+                        <p class="price">165 000 FCFA</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?q=80&w=800&auto=format&fit=crop" alt="Escarpins à talon">
+                        <button class="wishlist-toggle" aria-label="Ajouter aux favoris"><i class="fa-regular fa-heart"></i></button>
+                        <button class="quick-add" data-name="Escarpins Velours" data-price="105000">Ajout rapide +</button>
+                    </div>
+                    <div class="product-info">
+                        <h3><a href="produit.html">Escarpins Velours</a></h3>
+                        <p class="price">105 000 FCFA</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-badge">Exclusif</span>
+                        <img src="https://images.unsplash.com/photo-1508771400123-e194ad75c0e3?q=80&w=800&auto=format&fit=crop" alt="Parfum de luxe">
+                        <button class="wishlist-toggle" aria-label="Ajouter aux favoris"><i class="fa-regular fa-heart"></i></button>
+                        <button class="quick-add" data-name="Eau de Parfum Rosé" data-price="58000">Ajout rapide +</button>
+                    </div>
+                    <div class="product-info">
+                        <h3><a href="produit.html">Eau de Parfum Rosé</a></h3>
+                        <p class="price">58 000 FCFA</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOOKS EN VIDÉO -->
+    <section class="video-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nos looks en mouvement</h2>
+                <p>Nos clientes portent la collection. Touchez une vidéo pour la voir en grand.</p>
+            </div>
+            <div class="video-grid">
+                <button type="button" class="video-card video-card--portrait" data-video="videos/look-vertical.mp4" aria-label="Regarder le look 01 en grand">
+                    <video src="videos/look-vertical.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+                    <span class="video-play"><i class="fa-solid fa-play"></i></span>
+                    <span class="video-caption"><small>Look 01</small>L'allure de soirée</span>
+                </button>
+                <button type="button" class="video-card" data-video="videos/look-1.mp4" aria-label="Regarder le look 02 en grand">
+                    <video src="videos/look-1.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+                    <span class="video-play"><i class="fa-solid fa-play"></i></span>
+                    <span class="video-caption"><small>Look 02</small>Élégance au quotidien</span>
+                </button>
+                <button type="button" class="video-card" data-video="videos/look-2.mp4" aria-label="Regarder le look 03 en grand">
+                    <video src="videos/look-2.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+                    <span class="video-play"><i class="fa-solid fa-play"></i></span>
+                    <span class="video-caption"><small>Look 03</small>Chic &amp; affirmée</span>
+                </button>
+            </div>
+            <div class="video-cta">
+                <a href="boutique.html" class="btn-primary">Shopper les looks</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- LECTEUR VIDÉO PLEIN ÉCRAN -->
+    <div class="video-modal" hidden>
+        <button type="button" class="video-modal-close" aria-label="Fermer la vidéo"><i class="fa-solid fa-xmark"></i></button>
+        <video controls playsinline></video>
+    </div>
+
+    <!-- BANNIÈRE BEAUTÉ -->
+    <section class="beauty-banner">
+        <div class="beauty-content">
+            <h2>L'essence de la féminité.</h2>
+            <p>Plongez dans notre univers de parfums et cosmétiques d'exception.</p>
+            <a href="beaute.html" class="btn-secondary">Explorer la beauté</a>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-section">
+        <div class="container">
+            <h2>Rejoignez le club privé</h2>
+            <p>Bénéficiez de <strong>-10%</strong> sur votre première commande et recevez nos offres exclusives.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Votre adresse email" required>
+                <button type="submit" class="btn-primary">S'inscrire</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>LADY FIRST SHOP</h4>
+                <p>La mode féminine dans toute sa splendeur. Élégance, qualité et modernité, livrées à Bamako et partout au Mali.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://wa.me/22375846178" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Boutique</h4>
+                <a href="nouveautes.html">Nouveautés</a>
+                <a href="boutique.html">Robes & Ensembles</a>
+                <a href="boutique.html">Sacs & Accessoires</a>
+                <a href="beaute.html">Beauté & Parfums</a>
+            </div>
+            <div class="footer-col">
+                <h4>Aide</h4>
+                <a href="faq.html">Livraison & Retours</a>
+                <a href="guide-tailles.html">Guide des tailles</a>
+                <a href="contact.html">Nous contacter</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+            <div class="footer-col">
+                <h4>La Maison</h4>
+                <a href="a-propos.html">À propos</a>
+                <a href="favoris.html">Mes favoris</a>
+                <a href="recherche.html">Recherche</a>
+                <a href="panier.html">Mon panier</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lady First Shop. Tous droits réservés. Bamako, Mali.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/video-gallery.js"></script>
+</body>
+</html>

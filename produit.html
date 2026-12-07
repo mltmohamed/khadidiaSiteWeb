@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robe Élégante | Lady First Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="top-bar"><p>Livraison offerte à Bamako dès 50 000 FCFA d'achat ✨</p></div>
+
+    <header class="header">
+        <div class="header-container">
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+            <nav class="nav-menu">
+                <a href="index.html">Accueil</a>
+                <a href="boutique.html">Boutique</a>
+                <a href="nouveautes.html">Nouveautés</a>
+                <a href="beaute.html">Beauté</a>
+                <a href="a-propos.html">À propos</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="logo"><a href="index.html">LADY FIRST<span>SHOP</span></a></div>
+            <div class="header-icons">
+                <a href="recherche.html" aria-label="Recherche"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <button aria-label="Compte"><i class="fa-regular fa-user"></i></button>
+                <a href="favoris.html" aria-label="Favoris"><i class="fa-regular fa-heart"></i></a>
+                <a href="panier.html" class="cart-btn" aria-label="Panier"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cart-count">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="product-page container">
+        <div class="breadcrumb">
+            <a href="index.html">Accueil</a> / <a href="boutique.html">Boutique</a> / <span>Robe Élégante Noire</span>
+        </div>
+
+        <div class="product-layout">
+            <div class="product-gallery">
+                <div class="main-image">
+                    <img src="https://images.unsplash.com/photo-1568251188392-ae32f898cb3b?q=80&w=1000&auto=format&fit=crop" alt="Robe Élégante Noire">
+                </div>
+                <div class="thumbnail-list">
+                    <img src="https://images.unsplash.com/photo-1568251188392-ae32f898cb3b?q=80&w=200&auto=format&fit=crop" class="active" alt="Miniature 1">
+                    <img src="https://images.unsplash.com/photo-1761574028030-6d42536b9b12?q=80&w=200&auto=format&fit=crop" alt="Miniature 2">
+                </div>
+            </div>
+
+            <div class="product-details">
+                <span class="brand">LADY FIRST SHOP</span>
+                <h1>Robe Élégante Noire</h1>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                    <span>(12 avis)</span>
+                </div>
+                <p class="product-price">85 000 FCFA</p>
+                
+                <p class="product-description">
+                    Sublimez votre silhouette avec notre robe emblématique. Coupe ajustée, tissu premium et finitions soignées. Parfaite pour vos soirées d'exception.
+                </p>
+
+                <div class="size-selector">
+                    <h3>Taille</h3>
+                    <div class="sizes">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn active">S</button>
+                        <button class="size-btn">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                    </div>
+                </div>
+
+                <div class="product-actions">
+                    <div class="quantity">
+                        <button class="qty-btn minus">-</button>
+                        <input type="number" value="1" min="1" id="qty">
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                    <button class="btn-primary add-to-cart-btn" data-name="Robe Élégante Noire" data-price="85000">Ajouter au panier</button>
+                    <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                </div>
+
+                <div class="accordion">
+                    <details>
+                        <summary>Livraison & Retours <i class="fa-solid fa-chevron-down"></i></summary>
+                        <p><strong>Livraison à Bamako :</strong> 2 000 FCFA (Offerte dès 50 000 FCFA).<br><strong>Régions du Mali :</strong> 5 000 FCFA via transporteur.<br>Retours gratuits sous 7 jours.</p>
+                    </details>
+                    <details>
+                        <summary>Guide des tailles <i class="fa-solid fa-chevron-down"></i></summary>
+                        <p>Consultez notre guide pour trouver la taille parfaite.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+
+        <section class="shop-section" style="padding: 0;">
+            <div class="section-header">
+                <h2>Vous aimerez aussi</h2>
+                <p>Complétez votre look avec notre sélection.</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1691480250099-a63081ecfcb8?q=80&w=800&auto=format&fit=crop" alt="Sac à main">
+                        <button class="wishlist-toggle" aria-label="Favoris"><i class="fa-regular fa-heart"></i></button>
+                        <button class="quick-add" data-name="Sac à Main Iconique" data-price="165000">Ajout rapide +</button>
+                    </div>
+                    <div class="product-info">
+                        <h3><a href="produit.html">Sac à Main Iconique</a></h3>
+                        <p class="price">165 000 FCFA</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?q=80&w=800&auto=format&fit=crop" alt="Escarpins">
+                        <button class="wishlist-toggle" aria-label="Favoris"><i class="fa-regular fa-heart"></i></button>
+                        <button class="quick-add" data-name="Escarpins Velours" data-price="105000">Ajout rapide +</button>
+                    </div>
+                    <div class="product-info">
+                        <h3><a href="produit.html">Escarpins Velours</a></h3>
+                        <p class="price">105 000 FCFA</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1508771400123-e194ad75c0e3?q=80&w=800&auto=format&fit=crop" alt="Parfum">
+                        <button class="wishlist-toggle" aria-label="Favoris"><i class="fa-regular fa-heart"></i></button>
+                        <button class="quick-add" data-name="Eau de Parfum Rosé" data-price="58000">Ajout rapide +</button>
+                    </div>
+                    <div class="product-info">
+                        <h3><a href="produit.html">Eau de Parfum Rosé</a></h3>
+                        <p class="price">58 000 FCFA</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1791214278205-0aa1c2433fde?q=80&w=800&auto=format&fit=crop" alt="Montre">
+                        <button class="wishlist-toggle" aria-label="Favoris"><i class="fa-regular fa-heart"></i></button>
+                        <button class="quick-add" data-name="Montre Dorée" data-price="130000">Ajout rapide +</button>
+                    </div>
+                    <div class="product-info">
+                        <h3><a href="produit.html">Montre Dorée</a></h3>
+                        <p class="price">130 000 FCFA</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>LADY FIRST SHOP</h4>
+                <p>La mode féminine dans toute sa splendeur. Élégance, qualité et modernité, livrées à Bamako et partout au Mali.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://wa.me/22375846178" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Boutique</h4>
+                <a href="nouveautes.html">Nouveautés</a>
+                <a href="boutique.html">Robes & Ensembles</a>
+                <a href="boutique.html">Sacs & Accessoires</a>
+                <a href="beaute.html">Beauté & Parfums</a>
+            </div>
+            <div class="footer-col">
+                <h4>Aide</h4>
+                <a href="faq.html">Livraison & Retours</a>
+                <a href="guide-tailles.html">Guide des tailles</a>
+                <a href="contact.html">Nous contacter</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+            <div class="footer-col">
+                <h4>La Maison</h4>
+                <a href="a-propos.html">À propos</a>
+                <a href="favoris.html">Mes favoris</a>
+                <a href="recherche.html">Recherche</a>
+                <a href="panier.html">Mon panier</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lady First Shop. Tous droits réservés. Bamako, Mali.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
